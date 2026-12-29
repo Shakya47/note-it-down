@@ -265,3 +265,72 @@
   background-color: var(--color-red);
   color: #FFFFFF;
 }
+
+.guide {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: var(--color-white);
+  border: var(--border-width) solid var(--color-dark);
+  border-radius: var(--border-radius-md);
+  box-shadow: 2px 2px 0px var(--color-dark);
+}
+
+.guideTitle {
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.steps {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.steps li + li {
+  margin-top: 4px;
+}
+
+.deployBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background-color: var(--color-white);
+  border: var(--border-width) solid var(--color-dark);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-main);
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--color-dark);
+  text-decoration: none;
+  text-align: center;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.deployBtn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px var(--color-dark);
+}
+
+.deployBtn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px var(--color-dark);
+}
+
+.cfLogo {
+  flex: none;
+}
+
+.faqItem {
+  margin: 6px 0 0 8px;
+  font-size: 11px;
+}
+
+.faqItem summary {
+  font-weight: 700;
+}
